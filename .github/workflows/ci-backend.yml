@@ -2,9 +2,9 @@ name: CI Backend
 
 on:
   push:
-    branches: [ "main" ]
+    branches: ["main"]
   pull_request:
-    branches: [ "main" ]
+    branches: ["main"]
 
 jobs:
   test-backend:
@@ -27,5 +27,4 @@ jobs:
       - name: Ejecutar pruebas del backend
         run: |
           cd backend
-          run: npm test --if-present
-
+          npm test --if-present
